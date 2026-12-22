@@ -2,6 +2,17 @@
 
 What changed in each release of Iris for Windows. Installed copies update themselves.
 
+## 0.1.4 (2026-12-22)
+
+### New
+- **Several snips in one question.** With Iris open, press your snip hotkey again to add another part of the screen. While an answer is showing, the new snip goes with your follow-up. Snips are numbered, so you can ask about "snip 2". Up to 6 per question.
+- The question box says which hotkey adds another snip, and you can drag it out of the way.
+- A setting to turn off the blue outline around the snip (Settings → Appearance).
+
+### Changed
+- Only closing Iris (Esc or ✕) ends a conversation. *New snip* in the answer window is now *Add snip*, and *New snip* in the tray menu is now *Snip*.
+- The Glass theme is gone. If you used it, Iris switches to Dark with the same see-through level. Blur is still its own setting.
+
 ## 0.1.3 (2026-12-19)
 
 ### Security
