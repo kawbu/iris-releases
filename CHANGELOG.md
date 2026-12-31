@@ -2,6 +2,12 @@
 
 What changed in each release of Iris for Windows. Installed copies update themselves.
 
+## 0.2.1 (2026-12-31)
+
+### Fixes
+- **Automatic updates work again on PCs that hold an expired certificate.** On those, Iris couldn't connect to GitHub and never said so. If your copy is older than this one and hasn't updated by itself, install this version by hand once.
+- If updates keep being refused, Iris now tells you, and the tray menu has *Update by hand*.
+
 ## 0.2.0 (2026-12-31)
 
 ### New
