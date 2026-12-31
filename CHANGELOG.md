@@ -2,6 +2,11 @@
 
 What changed in each release of Iris for Windows. Installed copies update themselves.
 
+## 0.2.0 (2026-12-31)
+
+### New
+- **Skills.** Import markdown files with instructions, such as how to translate or explain errors, in Settings → Skills. Type `/` in the question box to use one, and it stays on for the conversation. Skills work with every model. They are instructions only: Iris never runs anything in them.
+
 ## 0.1.4 (2026-12-22)
 
 ### New
